@@ -66,7 +66,7 @@ export function FallingPetals({
         tiltY: 20 + rand() * 18,
         initialProgress: rand(),
         opacity: isFront ? 0.68 + rand() * 0.24 : 0.62 + rand() * 0.26,
-        blur: isFront ? (rand() > 0.62 ? 0.7 : 0) : 0.25 + rand() * 0.45,
+        blur: isMobile ? 0 : isFront ? (rand() > 0.62 ? 0.7 : 0) : 0.25 + rand() * 0.45,
         driftX: (rand() - 0.44) * 64,
       };
     });

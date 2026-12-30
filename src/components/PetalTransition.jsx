@@ -74,7 +74,7 @@ export function PetalTransition({
         spinY: (rand() > 0.5 ? 1 : -1) * (22 + rand() * 20),
         delay: (wave ? 0.22 : 0.04) + rand() * 0.22,
         duration: 1.55 + rand() * 0.75,
-        blur: isForeground ? 1.6 + rand() * 1.1 : isDistant ? 0.5 : 0,
+        blur: isNarrow ? 0 : isForeground ? 1.4 + rand() * 0.8 : isDistant ? 0.5 : 0,
         maxOpacity: isForeground ? 0.74 : isDistant ? 0.7 : 0.94,
         scaleStart: 0.42 + rand() * 0.3,
         scaleEnd: isForeground ? 1.38 + rand() * 0.38 : 0.95 + rand() * 0.38,
